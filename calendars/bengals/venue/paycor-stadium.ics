@@ -6,26 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Cincinnati Bengals (Home) – Paycor Stadium
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:7a5693f1b0522a65d8718d51
-SUMMARY:New Orleans Saints at Cincinnati Bengals
-DTSTAMP:20261129T080248Z
-DTSTART:20261129T180000Z
-DTEND:20261129T210000Z
-DESCRIPTION:Watch the game on CBS or Game Pass: https://www.bengals.com/gam
-	e-day/2026/regular-season/week-12-saints/\n--\nDownload official Cincinnat
-	i Bengals app:\niOS (https://apps.apple.com/app/cincinnati-bengals/id49257
-	0103)\n\nAndroid (https://play.google.com/store/apps/details?id=com.yinzca
-	m.nfl.bengals&hl=en_US)\n\nhttps://www.bengals.com\n\n\nhttps://www.bengal
-	s.com/schedule/
-URL:https://www.bengals.com/schedule/
-LOCATION:Paycor Stadium\, Cincinnati
-STATUS:CONFIRMED
-CATEGORIES:Football,Regular Season
-END:VEVENT
-BEGIN:VEVENT
-UID:ad8f4b06eff11b9ccc739c4a
+UID:cd14efb3b09c4bfa106dbef3
 SUMMARY:Kansas City Chiefs at Cincinnati Bengals
-DTSTAMP:20261129T080248Z
+DTSTAMP:20261130T080251Z
 DTSTART:20261213T212500Z
 DTEND:20261214T002500Z
 DESCRIPTION:Watch the game on FOX or Game Pass: https://www.bengals.com/gam
@@ -40,9 +23,9 @@ STATUS:CONFIRMED
 CATEGORIES:Football,Regular Season
 END:VEVENT
 BEGIN:VEVENT
-UID:f7f7cac31f5ac3c900765599
+UID:54e497e59cc9958952124a40
 SUMMARY:Baltimore Ravens at Cincinnati Bengals
-DTSTAMP:20261129T080248Z
+DTSTAMP:20261130T080251Z
 DTSTART:20270101T011500Z
 DTEND:20270101T041500Z
 DESCRIPTION:Watch the game on Prime Video or Game Pass: https://www.bengals
