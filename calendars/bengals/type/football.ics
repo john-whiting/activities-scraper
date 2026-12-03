@@ -6,11 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Cincinnati Bengals (Home) – Football
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:a3c068de6052ee1374f2936f
+UID:9b6e8456b526a19d19f2475c
 SUMMARY:Kansas City Chiefs at Cincinnati Bengals
-DTSTAMP:20261201T080329Z
-DTSTART:20261213T212500Z
-DTEND:20261214T002500Z
+DTSTAMP:20261203T093236Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
 DESCRIPTION:Watch the game on FOX or Game Pass: https://www.bengals.com/gam
 	e-day/2026/regular-season/week-14-chiefs/\n--\nDownload official Cincinnat
 	i Bengals app:\niOS (https://apps.apple.com/app/cincinnati-bengals/id49257
@@ -23,9 +23,9 @@ STATUS:CONFIRMED
 CATEGORIES:Football,Regular Season
 END:VEVENT
 BEGIN:VEVENT
-UID:52c1ac2bb46a61d749650e09
+UID:90940e5d5fca9cd8bd2832e4
 SUMMARY:Baltimore Ravens at Cincinnati Bengals
-DTSTAMP:20261201T080329Z
+DTSTAMP:20261203T093236Z
 DTSTART:20270101T011500Z
 DTEND:20270101T041500Z
 DESCRIPTION:Watch the game on Prime Video or Game Pass: https://www.bengals
