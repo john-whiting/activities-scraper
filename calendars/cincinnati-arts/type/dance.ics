@@ -6,50 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Cincinnati Arts – Dance
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:3538db8b196c2cca65fff841
-SUMMARY:Mutual Dance Theatre in Up-Close '26
-DTSTAMP:20261204T080233Z
-DTSTART:20261205T003000Z
-DESCRIPTION:Surround yourself in an enrapturing modern dance experience Up-
-	Close is Mutual Dance Theatre's own resident company\, performing in the r
-	ound\, inches from the audience. Every seat is a front-row seat\, and past
-	 audiences describe it as immersive\, immediate\, and unforgettable. An au
-	dience favorite and quickly sold-out every year\, Up-Close is not your typ
-	ical dance performance. In the converted rehearsal studio\, audience membe
-	rs can feel the movement through the floor\, hear the breaths\, and be par
-	t of the action of new experimental\, long-form works. This year's program
-	 restages Steven P. Evans's |S|P|A|C|E| which features a floor-to-ceiling 
-	curtain of translucent plastic that divides the room — and the audience — 
-	in two. Made during the isolation of 2020\, |S|P|A|C|E| poses questions ab
-	out distance\, misunderstanding\, and the ways we mask and separate from o
-	ne another. In a season built around what we inherit and what persists\, t
-	his look back lands with resonance. The program also includes an exciting 
-	new work by Countess V. Winfrey\, newly appointed associate artistic direc
-	tor for her 14th season with Dayton Contemporary Dance Company. Back for a
-	 second commission in this unique format\, Winfrey's first Up-Close Work (
-	Somewhere\, They Freed Themselves) was described by an audience as her opu
-	s. Winfrey's new piece arrives at the height of her career. Tickets are li
-	mited: this is the only chance all season to see Mutual Dance Theatre's re
-	sident company this close\, breath and step within reach! For more informa
-	tion\, visit mutualdance.org ADDITIONAL EVENTS: Saturday\, December 5\, 20
-	26: Learn portions of Winfrey's new work in a repertory masterclass in the
-	 actual performance space. Saturday\, December 12\, 2026: American Sign La
-	nguage interpretation provided at the performance. THIS PERFORMANCE DOES N
-	OT TAKE PLACE AT THE ARONOFF. IT TAKES PLACE AT MUTUAL ARTS HARTWELL STUDI
-	O: 8222 MONON AVE\, CINCINNATI\, OH 45216.\n\nhttps://www.cincinnatiarts.o
-	rg/events/detail/mutual-dance-theatre-in-up-close-26
-URL:https://www.cincinnatiarts.org/events/detail/mutual-dance-theatre-in-up
-	-close-26
-LOCATION:Mutual Arts Center Hartwell Studio\, 8222 Monon Ave\, Cin\, OH 452
-	16\, Mutual Arts Center Hartwell
-STATUS:CONFIRMED
-CATEGORIES:Dance
-DURATION:PT2H
-END:VEVENT
-BEGIN:VEVENT
 UID:2bf3988629eb296a8af6f92a
 SUMMARY:Mutual Dance Theatre in Up-Close '26
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20261206T003000Z
 DESCRIPTION:Surround yourself in an enrapturing modern dance experience Up-
 	Close is Mutual Dance Theatre's own resident company\, performing in the r
@@ -90,7 +49,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cd3b6f7cbf3a93f415eb30bf
 SUMMARY:Mutual Dance Theatre in Up-Close '26
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20261212T003000Z
 DESCRIPTION:Surround yourself in an enrapturing modern dance experience Up-
 	Close is Mutual Dance Theatre's own resident company\, performing in the r
@@ -131,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d26edfafff24c0fda7cf523e
 SUMMARY:Mutual Dance Theatre in Up-Close '26
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20261213T003000Z
 DESCRIPTION:Surround yourself in an enrapturing modern dance experience Up-
 	Close is Mutual Dance Theatre's own resident company\, performing in the r
@@ -170,35 +129,9 @@ CATEGORIES:Dance
 DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
-UID:86228ae0200442b8aee97dce
-SUMMARY:David Choate's Hot Chocolate 2026
-DTSTAMP:20261204T080233Z
-DTSTART:20261205T010000Z
-DESCRIPTION:The holiday tradition Cincinnati has embraced is back! Now in i
-	ts 6th spectacular year\, David Choate's Hot Chocolate: An African America
-	n Nutcracker returns to the Aronoff Center\, and rumor has it this year is
-	 "hotter" than ever! Hot Chocolate is a fresh production filled with breat
-	htaking dance\, unforgettable music\, dazzling visuals\, and the warmth of
-	 family\, culture\, and community. Inspired by the timeless magic of The N
-	utcracker\, Hot Chocolate reimagines the classic through the richness of t
-	he African American experience\, blending ballet with contemporary\, jazz\
-	, modern\, hip-hop\, African diasporic movement\, and powerful storytellin
-	g. Whether you're discovering Hot Chocolate for the first time or returnin
-	g to make it part of your family's holiday tradition\, 2026 promises to be
-	 the biggest\, boldest\, and most magical production yet! Experience the m
-	agic. Feel the warmth. Start a new holiday tradition.\n\nhttps://www.cinci
-	nnatiarts.org/events/detail/david-choates-hot-chocolate-2026
-URL:https://www.cincinnatiarts.org/events/detail/david-choates-hot-chocolat
-	e-2026
-LOCATION:Jarson-Kaplan Theater\, Aronoff Center
-STATUS:CONFIRMED
-CATEGORIES:Dance
-DURATION:PT2H
-END:VEVENT
-BEGIN:VEVENT
 UID:3497e149a4a9d1234bc406a2
 SUMMARY:David Choate's Hot Chocolate 2026
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20261205T190000Z
 DESCRIPTION:The holiday tradition Cincinnati has embraced is back! Now in i
 	ts 6th spectacular year\, David Choate's Hot Chocolate: An African America
@@ -224,7 +157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:edf186977fcde1f851f8dfe9
 SUMMARY:David Choate's Hot Chocolate 2026
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20261206T010000Z
 DESCRIPTION:The holiday tradition Cincinnati has embraced is back! Now in i
 	ts 6th spectacular year\, David Choate's Hot Chocolate: An African America
@@ -250,7 +183,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8d67b0b8628db36f73caafdd
 SUMMARY:Winter Ball 2026
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20261213T010000Z
 DESCRIPTION:Join USA Dance Cincinnati for a magical evening of ballroom dan
 	cing at the beautiful Music Hall Ballroom as we celebrate the holiday seas
@@ -290,7 +223,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:afe598f0e6ca04d42cb134af
 SUMMARY:The Nutcracker
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20261218T003000Z
 DTEND:20261227T233000Z
 DESCRIPTION:Performance Times December 17\, 2026 7:30PM December 18\, 2026 
@@ -312,7 +245,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2902349a5c58c6b09ecb3d8b
 SUMMARY:Romeo and Juliet
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20270213T003000Z
 DTEND:20270221T003000Z
 DESCRIPTION:Performance Times February 12\, 2027 7:30PM February 13\, 2027 
@@ -334,7 +267,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:388f3d9f7c8c051e03681938
 SUMMARY:Mutual Dance Theatre presents Boca Tuya of NYC
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20270227T003000Z
 DESCRIPTION:PARENTAL ADVISORY: This production includes non-sexual artistic
 	 nudity (visible breasts under a mesh top). Parents and guardians are enco
@@ -373,7 +306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e332189e0a906ce74cce501c
 SUMMARY:Mutual Dance Theatre presents Boca Tuya of NYC
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20270228T003000Z
 DESCRIPTION:PARENTAL ADVISORY: This production includes non-sexual artistic
 	 nudity (visible breasts under a mesh top). Parents and guardians are enco
@@ -412,7 +345,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8178af809beeb3e3d99caeaf
 SUMMARY:Director’s Vision: Two Voices
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20270402T233000Z
 DTEND:20270404T170000Z
 DESCRIPTION:Performance Times April 2\, 2027 7:30PM April 3\, 2027 2:00PM A
@@ -437,7 +370,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:de547e99652fd11defb6193e
 SUMMARY:The Family Series: Hansel and Gretel
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20270409T223000Z
 DTEND:20270411T183000Z
 DESCRIPTION:Performance Times April 9\, 2027 6:30PM April 10\, 2027 11:00AM
@@ -460,7 +393,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0539946c0277ca0eb986a549
 SUMMARY:Mutual Dance Theatre in Modern Mix '27
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20270430T233000Z
 DESCRIPTION:Mutual Dance Theatre in MODERN MIX '27 PRICES: Starting at $29.
 	 $5 Early Bird Discount for tickets purchased by April 4\, 2027. Seniors/S
@@ -501,7 +434,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:59df698f1655ef260510ca7c
 SUMMARY:Mutual Dance Theatre in Modern Mix '27
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20270501T233000Z
 DESCRIPTION:Mutual Dance Theatre in MODERN MIX '27 PRICES: Starting at $29.
 	 $5 Early Bird Discount for tickets purchased by April 4\, 2027. Seniors/S
@@ -542,7 +475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:de370f8dccc24f1cb46abe47
 SUMMARY:Riverdance 30 - The New Generation
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20270525T233000Z
 DESCRIPTION:Experience the original phenomenon. A thrilling celebration of 
 	music and dance\, Riverdance returns in a spectacular new production with 
@@ -564,7 +497,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:66546c179c0a70cee74b78d8
 SUMMARY:Riverdance 30 - The New Generation
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20270526T233000Z
 DESCRIPTION:Experience the original phenomenon. A thrilling celebration of 
 	music and dance\, Riverdance returns in a spectacular new production with 
@@ -586,7 +519,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:05322ab53c35fb280e72f2c3
 SUMMARY:Riverdance 30 - The New Generation
-DTSTAMP:20261204T080233Z
+DTSTAMP:20261205T080222Z
 DTSTART:20270527T233000Z
 DESCRIPTION:Experience the original phenomenon. A thrilling celebration of 
 	music and dance\, Riverdance returns in a spectacular new production with 
