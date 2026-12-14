@@ -6,26 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Cincinnati Bengals (Home) – Paycor Stadium
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:50c0e057b9bb89e8d2a330b6
-SUMMARY:Kansas City Chiefs at Cincinnati Bengals
-DTSTAMP:20261213T080252Z
-DTSTART:20261213T180000Z
-DTEND:20261213T210000Z
-DESCRIPTION:Watch the game on FOX or Game Pass: https://www.bengals.com/gam
-	e-day/2026/regular-season/week-14-chiefs/\n--\nDownload official Cincinnat
-	i Bengals app:\niOS (https://apps.apple.com/app/cincinnati-bengals/id49257
-	0103)\n\nAndroid (https://play.google.com/store/apps/details?id=com.yinzca
-	m.nfl.bengals&hl=en_US)\n\nhttps://www.bengals.com\n\n\nhttps://www.bengal
-	s.com/schedule/
-URL:https://www.bengals.com/schedule/
-LOCATION:Paycor Stadium\, Cincinnati
-STATUS:CONFIRMED
-CATEGORIES:Football,Regular Season
-END:VEVENT
-BEGIN:VEVENT
-UID:d091ecc3ab169fd90db1690f
+UID:571493a5cc2bcd6088742a05
 SUMMARY:Baltimore Ravens at Cincinnati Bengals
-DTSTAMP:20261213T080252Z
+DTSTAMP:20261214T080245Z
 DTSTART:20270101T011500Z
 DTEND:20270101T041500Z
 DESCRIPTION:Watch the game on Prime Video or Game Pass: https://www.bengals
