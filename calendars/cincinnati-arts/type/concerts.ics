@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:4b07c85508cf345756ffdcdf
 SUMMARY:Rocky Mountain High Experience®: John Denver Christmas
-DTSTAMP:20261216T080219Z
+DTSTAMP:20261217T080233Z
 DTSTART:20261218T190000Z
 DESCRIPTION:Get ready to fall in love with the holidays all over again! Roc
 	ky Mountain High Experience®: A John Denver Christmas takes you back to th
@@ -37,7 +37,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d7ae385245c276f6919f8794
 SUMMARY:Rocky Mountain High Experience®: John Denver Christmas
-DTSTAMP:20261216T080219Z
+DTSTAMP:20261217T080233Z
 DTSTART:20261219T003000Z
 DESCRIPTION:Get ready to fall in love with the holidays all over again! Roc
 	ky Mountain High Experience®: A John Denver Christmas takes you back to th
@@ -66,7 +66,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:efff50593da57185a438d336
 SUMMARY:Rocky Mountain High Experience®: John Denver Christmas
-DTSTAMP:20261216T080219Z
+DTSTAMP:20261217T080233Z
 DTSTART:20261219T190000Z
 DESCRIPTION:Get ready to fall in love with the holidays all over again! Roc
 	ky Mountain High Experience®: A John Denver Christmas takes you back to th
@@ -95,7 +95,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:12fa81ed6720701bdc880e16
 SUMMARY:Rocky Mountain High Experience®: John Denver Christmas
-DTSTAMP:20261216T080219Z
+DTSTAMP:20261217T080233Z
 DTSTART:20261220T003000Z
 DESCRIPTION:Get ready to fall in love with the holidays all over again! Roc
 	ky Mountain High Experience®: A John Denver Christmas takes you back to th
@@ -124,7 +124,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:452c22e214884d6e5d0edd92
 SUMMARY:William Shakespeare’s Romeo + Juliet Film in Concert
-DTSTAMP:20261216T080219Z
+DTSTAMP:20261217T080233Z
 DTSTART:20270113T003000Z
 DESCRIPTION:Celebrate the 30th anniversary of Baz Luhrmann’s iconic 1996 fi
 	lm with William Shakespeare’s Romeo + Juliet Film in Concert\, a live cine
@@ -158,7 +158,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:06afd2d816a2b21770a22175
 SUMMARY:Elvis Tribute Artist Spectacular
-DTSTAMP:20261216T080219Z
+DTSTAMP:20261217T080233Z
 DTSTART:20270117T003000Z
 DESCRIPTION:THE ELVIS TRIBUTE ARTIST SPECTACULAR is an era-by-era tribute c
 	oncert celebrating the music and magic of Elvis Presley. The concert begin
@@ -186,6 +186,60 @@ DESCRIPTION:THE ELVIS TRIBUTE ARTIST SPECTACULAR is an era-by-era tribute c
 URL:https://www.cincinnatiarts.org/events/detail/elvis-tribute-artist-spect
 	acular-2
 LOCATION:Procter & Gamble Hall\, Aronoff Center
+STATUS:CONFIRMED
+CATEGORIES:Concerts
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:73560c9fdc156ba620fc172d
+SUMMARY:Motown Mania! 2027
+DTSTAMP:20261217T080233Z
+DTSTART:20270410T190000Z
+DESCRIPTION:Do you love the great Motown and R&B groups from the '60s throu
+	gh the '80s? Revisit the classic songs and stars of the Motown era with Th
+	e Motown Sounds of TOUCH! as they perform their "Classic Motown R&B Revue 
+	Show\," complete with heart-stopping harmonies\, dazzling choreography\, a
+	nd the memorable hits you love most from Motown's golden age! All backed b
+	y their live show band. They've performed alongside legendary artists like
+	 Al Green and The Temptations and have even shared the stage on NBC's The 
+	Winner Is\, reaching 8-10 million viewers. They'll perform songs like "Get
+	 Ready\," "My Girl\," "The Way You Do the Things You Do\," "Ain't Too Prou
+	d to Beg\," "Baby\, I Need Your Lovin'\," "Love Train\," "Oh\, What a Nigh
+	t!" and "Just My Imagination" – to name just a few! The show will include 
+	songs from popular groups such as The Temptations\, Smokey Robinson and th
+	e Miracles\, The Four Tops\, The Spinners\, The O'Jays\, Gladys Knight & T
+	he Pips\, The Delfonics\, and more. If you love those "Old School Oldies b
+	ut Goodies\," then you won't want to miss this unforgettable evening of fu
+	n!\n\nhttps://www.cincinnatiarts.org/events/detail/motown-mania-2027
+URL:https://www.cincinnatiarts.org/events/detail/motown-mania-2027
+LOCATION:Jarson-Kaplan Theater\, Aronoff Center
+STATUS:CONFIRMED
+CATEGORIES:Concerts
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:b80fb0df5504fa1271fafdad
+SUMMARY:Motown Mania! 2027
+DTSTAMP:20261217T080233Z
+DTSTART:20270410T233000Z
+DESCRIPTION:Do you love the great Motown and R&B groups from the '60s throu
+	gh the '80s? Revisit the classic songs and stars of the Motown era with Th
+	e Motown Sounds of TOUCH! as they perform their "Classic Motown R&B Revue 
+	Show\," complete with heart-stopping harmonies\, dazzling choreography\, a
+	nd the memorable hits you love most from Motown's golden age! All backed b
+	y their live show band. They've performed alongside legendary artists like
+	 Al Green and The Temptations and have even shared the stage on NBC's The 
+	Winner Is\, reaching 8-10 million viewers. They'll perform songs like "Get
+	 Ready\," "My Girl\," "The Way You Do the Things You Do\," "Ain't Too Prou
+	d to Beg\," "Baby\, I Need Your Lovin'\," "Love Train\," "Oh\, What a Nigh
+	t!" and "Just My Imagination" – to name just a few! The show will include 
+	songs from popular groups such as The Temptations\, Smokey Robinson and th
+	e Miracles\, The Four Tops\, The Spinners\, The O'Jays\, Gladys Knight & T
+	he Pips\, The Delfonics\, and more. If you love those "Old School Oldies b
+	ut Goodies\," then you won't want to miss this unforgettable evening of fu
+	n!\n\nhttps://www.cincinnatiarts.org/events/detail/motown-mania-2027
+URL:https://www.cincinnatiarts.org/events/detail/motown-mania-2027
+LOCATION:Jarson-Kaplan Theater\, Aronoff Center
 STATUS:CONFIRMED
 CATEGORIES:Concerts
 DURATION:PT2H
