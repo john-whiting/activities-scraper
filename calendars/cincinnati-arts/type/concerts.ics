@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:452c22e214884d6e5d0edd92
 SUMMARY:William Shakespeare’s Romeo + Juliet Film in Concert
-DTSTAMP:20261220T080224Z
+DTSTAMP:20261221T080249Z
 DTSTART:20270113T003000Z
 DESCRIPTION:Celebrate the 30th anniversary of Baz Luhrmann’s iconic 1996 fi
 	lm with William Shakespeare’s Romeo + Juliet Film in Concert\, a live cine
@@ -42,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:06afd2d816a2b21770a22175
 SUMMARY:Elvis Tribute Artist Spectacular
-DTSTAMP:20261220T080224Z
+DTSTAMP:20261221T080249Z
 DTSTART:20270117T003000Z
 DESCRIPTION:THE ELVIS TRIBUTE ARTIST SPECTACULAR is an era-by-era tribute c
 	oncert celebrating the music and magic of Elvis Presley. The concert begin
@@ -77,7 +77,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:73560c9fdc156ba620fc172d
 SUMMARY:Motown Mania! 2027
-DTSTAMP:20261220T080224Z
+DTSTAMP:20261221T080249Z
 DTSTART:20270410T190000Z
 DESCRIPTION:Do you love the great Motown and R&B groups from the '60s throu
 	gh the '80s? Revisit the classic songs and stars of the Motown era with Th
@@ -104,7 +104,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b80fb0df5504fa1271fafdad
 SUMMARY:Motown Mania! 2027
-DTSTAMP:20261220T080224Z
+DTSTAMP:20261221T080249Z
 DTSTART:20270410T233000Z
 DESCRIPTION:Do you love the great Motown and R&B groups from the '60s throu
 	gh the '80s? Revisit the classic songs and stars of the Motown era with Th
